@@ -491,15 +491,7 @@ hide:
     === "国内赛事"
         暂无已录入赛事。
     === "国际赛事"
-        ??? Quote "[Pointer Overflow CTF - 2026](https://pointeroverflowctf.com/)"  
-            [![](https://ctftime.org/media/events/logo-mini.png){ width="200" align=left }](https://pointeroverflowctf.com/)  
-            **比赛名称** : [Pointer Overflow CTF - 2026](https://pointeroverflowctf.com/)  
-            **比赛形式** : Jeopardy  
-            **比赛时间** : 2026-09-27 22:00:00 - 2026-12-06 22:00:00 UTC+8  
-            **比赛权重** : 0  
-            **赛事主办** : UWSP Pointers (https://ctftime.org/team/231536)  
-            **添加日历** : https://ctftime.org/event/3020.ics  
-            
+        暂无已录入赛事。
 
 === "*即将开始*"
     === "国内赛事"
@@ -2177,6 +2169,16 @@ hide:
             **比赛权重** : 24.83  
             **赛事主办** : K17 (https://ctftime.org/team/17058)  
             **添加日历** : https://ctftime.org/event/3145.ics  
+            
+
+        ??? Quote "[Pointer Overflow CTF - 2026](https://pointeroverflowctf.com/)"  
+            [![](https://ctftime.org/media/events/logo-mini.png){ width="200" align=left }](https://pointeroverflowctf.com/)  
+            **比赛名称** : [Pointer Overflow CTF - 2026](https://pointeroverflowctf.com/)  
+            **比赛形式** : Jeopardy  
+            **比赛时间** : 2026-09-27 22:00:00 - 2026-12-06 22:00:00 UTC+8  
+            **比赛权重** : 0  
+            **赛事主办** : UWSP Pointers (https://ctftime.org/team/231536)  
+            **添加日历** : https://ctftime.org/event/3020.ics  
             
 
         ??? Quote "[Hack.lu CTF 2026](https://flu.xxx/)"  
